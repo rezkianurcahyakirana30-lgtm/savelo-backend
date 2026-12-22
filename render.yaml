@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: savelo-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install && pip install --user yt-dlp
+    startCommand: node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 20
